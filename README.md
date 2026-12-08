@@ -1,98 +1,117 @@
-# Clinical Laboratory Data Analysis Project
+# Clinical Laboratory Data Analysis
+
+An end-to-end data analysis project using **Python, Pandas, NumPy, Matplotlib, and Excel** to explore laboratory workload, test frequency, patient demographics, and data quality.
 
 ## Project Overview
 
-This project demonstrates an end-to-end data analysis workflow using a simulated clinical laboratory dataset containing 200 laboratory records collected between January and June 2026.
+This project demonstrates how Python can be used to clean, validate, analyze, and visualize clinical laboratory data.
 
-The project explores laboratory workload, test frequency, patient demographics and data quality using Python and Microsoft Excel.
+A synthetic dataset containing 200 laboratory test records was generated and analyzed across four laboratory departments over six months.
 
-## Project Objectives
+The analysis focuses on identifying workload patterns, understanding test distribution, examining patient age groups, and evaluating data quality.
 
-- Generate and structure a laboratory dataset.
-- Identify and handle duplicate records.
-- Investigate missing values and assess data quality.
-- Perform exploratory data analysis (EDA).
-- Analyse laboratory workload by department.
-- Identify frequently performed laboratory tests.
-- Examine patient age distribution and monthly workload.
-- Create visualizations and an analytical dashboard.
-- Export cleaned data and analytical summaries to CSV and Excel.
+## Project Highlights
 
-## Tools and Technologies
+| Metric | Result |
+|---|---:|
+| Final laboratory records | 200 |
+| Initial records before duplicate removal | 203 |
+| Duplicate records removed | 3 |
+| Laboratory departments | 4 |
+| Laboratory test categories | 10 |
+| Analysis period | January–June 2026 |
+| Missing values in final dataset | 5 |
+| Visualizations produced | 4 |
+| Excel report worksheets | 6 |
 
-| Tool | Purpose |
-|---|---|
-| Python | Data analysis and programming |
-| Pandas | Data manipulation and cleaning |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Microsoft Excel | Reporting and presentation |
-| Visual Studio Code | Development environment |
+## Technologies Used
+
+- **Python** – Data generation and analysis
+- **Pandas** – Data manipulation, cleaning, grouping, and aggregation
+- **NumPy** – Numerical operations and reproducible random data generation
+- **Matplotlib** – Data visualization
+- **Excel / OpenPyXL** – Report generation and spreadsheet formatting
+- **Git and GitHub** – Version control and project hosting
 
 ## Dataset Description
 
-The dataset contains the following original fields:
+The synthetic dataset contains the following fields:
 
-- `Patient_ID`
-- `Age`
-- `Gender`
-- `Department`
-- `Test_Type`
-- `Result`
-- `Test_Date`
+| Column | Description |
+|---|---|
+| Patient_ID | Unique patient identifier |
+| Age | Patient age |
+| Gender | Patient gender |
+| Department | Laboratory department |
+| Test_Type | Laboratory test performed |
+| Result | Simulated test result |
+| Test_Date | Date the test was performed |
 
-Two additional analytical columns were created:
-
-- `Age_Group`
-- `Month`
-
-The dataset covers four laboratory departments:
+### Laboratory Departments
 
 - Haematology
 - Biochemistry
 - Microbiology
 - Serology
 
-It includes ten laboratory test categories.
+### Test Categories
 
-**Note:** All records are simulated and do not represent actual patients or clinical results.
+- Haemoglobin
+- WBC
+- Platelet Count
+- Glucose
+- Creatinine
+- ALT
+- Urine Culture
+- Stool Culture
+- HIV Screening
+- Hepatitis B Screening
 
-## Data Cleaning and Quality Assessment
+## Data Cleaning and Preparation
 
-The project deliberately introduced data-quality problems to practise cleaning techniques.
+The following data preparation activities were performed:
 
-Key findings:
+1. Generated 200 synthetic laboratory records.
+2. Introduced missing values to simulate real-world data quality challenges.
+3. Added three duplicate records to test duplicate detection.
+4. Identified and removed the three exact duplicate records.
+5. Preserved the original dataset before cleaning.
+6. Examined missing values across the dataset.
+7. Created age groups using Pandas `pd.cut()`.
+8. Extracted month names from test dates.
+9. Validated age ranges, negative results, and department-test combinations.
 
-- Original records: 200
-- Records after duplicate records were introduced: 203
-- Exact duplicate records identified and removed: 3
+### Data Quality Findings
+
+- Initial records: 203
+- Exact duplicate records removed: 3
 - Final records: 200
-- Remaining exact duplicate records: 0
-- Missing values in the original patient fields: 4
-- Missing values in the final analytical DataFrame: 5, including the derived `Age_Group` field
+- Missing values in the final DataFrame: 5
+- Remaining duplicate records: 0
 
-Missing values were preserved rather than replaced with invented patient information or laboratory results.
+The five missing values consist of one missing value each in Age, Gender, Department, Result, and the derived Age_Group column.
 
-Additional validation checks found no negative laboratory results, no ages outside the intended range of 18–80, and no invalid department-test combinations among records with a recorded department.
+Missing laboratory results were not imputed or replaced with artificial measurements.
 
-## Key Analytical Findings
+## Exploratory Data Analysis and Key Findings
 
 ### 1. Department Workload
 
-| Department | Records |
+| Department | Number of Records |
 |---|---:|
 | Haematology | 71 |
 | Biochemistry | 50 |
 | Serology | 41 |
 | Microbiology | 37 |
+| **Total classified** | **199** |
 
-Haematology recorded the highest workload.
+Haematology recorded the highest workload, followed by Biochemistry, Serology, and Microbiology.
 
-One record had a missing department.
+One record had a missing department value.
 
 ### 2. Laboratory Test Frequency
 
-| Test Type | Records |
+| Test | Frequency |
 |---|---:|
 | WBC | 28 |
 | Platelet Count | 22 |
@@ -105,11 +124,11 @@ One record had a missing department.
 | Urine Culture | 16 |
 | Creatinine | 10 |
 
-WBC was the most frequently recorded test.
+WBC was the most frequently recorded test, while Creatinine had the lowest recorded frequency.
 
 ### 3. Monthly Laboratory Workload
 
-| Month | Records |
+| Month | Number of Records |
 |---|---:|
 | January | 28 |
 | February | 25 |
@@ -117,59 +136,122 @@ WBC was the most frequently recorded test.
 | April | 38 |
 | May | 38 |
 | June | 32 |
+| **Total** | **200** |
 
-March recorded the highest workload.
+March recorded the highest workload, while February recorded the lowest.
 
 ### 4. Patient Age Distribution
 
-| Age Group | Records |
+| Age Group | Number of Records |
 |---|---:|
 | 18–30 | 38 |
 | 31–45 | 53 |
 | 46–60 | 41 |
 | 61–80 | 67 |
+| **Total classified** | **199** |
 
-The 61–80 age group had the highest representation.
+The 61–80 age group had the highest number of records, followed by the 31–45 age group.
 
 One record had a missing age.
 
 ## Visualizations
 
-The project includes the following charts:
+The project produced four visualizations to communicate the findings.
 
-1. Monthly Laboratory Workload
-2. Laboratory Test Frequency
-3. Department Workload
-4. Clinical Laboratory Analytics Dashboard
+### 1. Laboratory Analytics Dashboard
+
+A combined dashboard presenting monthly workload, test frequency, department workload, and patient age distribution.
+
+![Laboratory Analytics Dashboard](laboratory_analytics_dashboard.png)
+
+### 2. Department Workload
+
+A comparison of laboratory workload across the four departments.
+
+![Department Workload](department_workload.png)
+
+### 3. Laboratory Test Frequency
+
+A visualization of the frequency of the ten laboratory test categories.
+
+![Laboratory Test Frequency](laboratory_test_frequency.png)
+
+### 4. Monthly Laboratory Workload
+
+A visualization of laboratory workload trends from January to June 2026.
+
+![Monthly Laboratory Workload](monthly_laboratory_workload.png)
+
+## Test Result Analysis
+
+The project also examined test-result counts, averages, minimum values, and maximum values for each test category.
+
+These calculations were performed using Pandas `groupby()` and `agg()`.
+
+The analysis was retained in the Excel report under the **Test Result Analysis** worksheet.
+
+Because different test categories use different measurement scales, their numerical results were analyzed separately rather than treated as directly comparable.
+
+## Recommendations and Operational Insights
+
+Based on the synthetic workload analysis:
+
+1. **Workload planning:** Haematology and Biochemistry may require closer attention when planning departmental workload and resource allocation.
+2. **Monthly monitoring:** March recorded the highest workload, suggesting that monthly workload monitoring can help identify changes in service demand.
+3. **Test demand monitoring:** WBC and Platelet Count were among the most frequently recorded tests. Monitoring test frequency can support operational planning.
+4. **Data quality improvement:** Missing patient and test information should be investigated and addressed at the point of data entry.
+5. **Continuous reporting:** Regular dashboards can help laboratory managers monitor workload distribution and identify operational patterns.
+
+These are illustrative operational insights from synthetic data, not conclusions about an actual laboratory.
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| `laboratory_project.py` | Main Python analysis script |
-| `cleaned_laboratory_data.csv` | Exported cleaned dataset |
-| `laboratory_analytics_report.xlsx` | Multi-worksheet Excel report |
-| `monthly_laboratory_workload.png` | Monthly workload chart |
-| `laboratory_test_frequency.png` | Test frequency chart |
-| `department_workload.png` | Department workload chart |
-| `laboratory_analytics_dashboard.png` | Four-panel analytics dashboard |
+```text
+clinical-laboratory-data-analysis/
+│
+├── README.md
+├── laboratory_project.py
+├── cleaned_laboratory_data.csv
+├── laboratory_analytics_report.xlsx
+│
+├── laboratory_analytics_dashboard.png
+├── department_workload.png
+├── laboratory_test_frequency.png
+├── monthly_laboratory_workload.png
+│
+└── .gitignore
+```
 
-## Recommendations
+## Excel Report
 
-- Monitor departmental workload to support resource allocation.
-- Use test-frequency trends to support laboratory supply planning.
-- Maintain routine checks for missing and duplicated records.
-- Preserve original laboratory results and document any data corrections.
-- Continue monitoring monthly workload as additional records become available.
+The project generated an Excel workbook named `laboratory_analytics_report.xlsx` containing six worksheets:
+
+1. Cleaned Data
+2. Department Workload
+3. Test Frequency
+4. Monthly Workload
+5. Test Result Analysis
+6. Age Distribution
 
 ## Limitations
 
-This project uses simulated data. It does not establish actual clinical demand, diagnostic performance or patient outcomes.
+- The dataset is entirely synthetic and does not contain real patient records.
+- The generated test results are simulated values and are not clinical measurements.
+- Culture results use simplified numerical scores.
+- HIV and Hepatitis B screening results use simplified binary numerical codes.
+- No clinical reference ranges or diagnostic interpretations were applied.
+- The analysis covers a simulated six-month period and should not be interpreted as evidence of actual laboratory performance.
 
-Laboratory test units and validated clinical reference intervals were not established. The descriptive statistics should therefore not be used for clinical decision-making.
+**This project is for data analytics learning and portfolio demonstration only. It must not be used for clinical decision-making.**
 
 ## Conclusion
 
-This project demonstrates practical Python data analytics skills, including data generation, cleaning, validation, exploratory analysis, visualization and Excel reporting.
+This project demonstrates an end-to-end Python data analysis workflow, including synthetic data generation, data cleaning, validation, exploratory data analysis, aggregation, visualization, and Excel reporting.
 
-It represents a practical healthcare analytics portfolio project and demonstrates how data analysis can support laboratory workload monitoring and operational reporting.
+It also demonstrates the practical application of Python and data analytics techniques to a healthcare laboratory context.
+
+---
+
+**Tools:** Python | Pandas | NumPy | Matplotlib | Excel | Git | GitHub
+
+**Project Repository:** [Clinical Laboratory Data Analysis](https://github.com/asabiya1/clinical-laboratory-data-analysis)
