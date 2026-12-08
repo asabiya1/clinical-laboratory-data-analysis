@@ -1,0 +1,201 @@
+Patient_ID,Age,Gender,Department,Test_Type,Result,Test_Date,Age_Group,Month
+LAB001,56.0,Female,Serology,Hepatitis B Screening,1.0,2026-04-16,46-60,April
+LAB002,69.0,Male,Serology,HIV Screening,0.0,2026-01-14,61-80,January
+LAB003,46.0,Male,Microbiology,Stool Culture,84.96,2026-02-18,46-60,February
+LAB004,32.0,Male,Haematology,Platelet Count,420.05,2026-05-13,31-45,May
+LAB005,60.0,Female,Biochemistry,Glucose,3.9,2026-04-03,46-60,April
+LAB006,,Female,Haematology,Platelet Count,482.35,2026-06-09,,June
+LAB007,78.0,Female,Biochemistry,Glucose,13.44,2026-05-08,61-80,May
+LAB008,38.0,Male,Haematology,WBC,16.92,2026-06-10,31-45,June
+LAB009,56.0,Male,Biochemistry,ALT,142.93,2026-04-24,46-60,April
+LAB010,75.0,Male,Serology,Hepatitis B Screening,1.0,2026-01-14,61-80,January
+LAB011,36.0,Male,Haematology,Haemoglobin,7.29,2026-02-22,31-45,February
+LAB012,40.0,Female,Microbiology,Urine Culture,52.17,2026-03-10,31-45,March
+LAB013,28.0,Male,Biochemistry,ALT,,2026-05-21,18-30,May
+LAB014,28.0,Male,Biochemistry,Creatinine,165.5,2026-02-03,18-30,February
+LAB015,41.0,Female,Serology,HIV Screening,1.0,2026-03-15,31-45,March
+LAB016,70.0,Female,Serology,HIV Screening,1.0,2026-04-23,61-80,April
+LAB017,53.0,Male,Biochemistry,Glucose,9.84,2026-06-28,46-60,June
+LAB018,57.0,Female,Microbiology,Urine Culture,73.1,2026-05-05,46-60,May
+LAB019,41.0,Female,Haematology,Haemoglobin,8.49,2026-02-01,31-45,February
+LAB020,20.0,Male,Haematology,Haemoglobin,16.07,2026-01-08,18-30,January
+LAB021,39.0,Female,Serology,Hepatitis B Screening,0.0,2026-06-11,31-45,June
+LAB022,70.0,Female,Biochemistry,ALT,59.39,2026-06-05,61-80,June
+LAB023,19.0,Male,Biochemistry,Glucose,10.11,2026-03-03,18-30,March
+LAB024,41.0,Male,Microbiology,Stool Culture,75.05,2026-02-10,31-45,February
+LAB025,61.0,Female,Haematology,WBC,12.26,2026-03-21,61-80,March
+LAB026,47.0,Male,,ALT,135.3,2026-05-22,46-60,May
+LAB027,55.0,Male,Biochemistry,ALT,70.6,2026-01-04,46-60,January
+LAB028,19.0,Male,Serology,HIV Screening,1.0,2026-05-22,18-30,May
+LAB029,77.0,Female,Haematology,Platelet Count,432.93,2026-04-15,61-80,April
+LAB030,38.0,Female,Serology,Hepatitis B Screening,0.0,2026-01-24,31-45,January
+LAB031,50.0,Female,Haematology,WBC,10.78,2026-02-27,46-60,February
+LAB032,29.0,Female,Haematology,WBC,8.39,2026-01-30,18-30,January
+LAB033,75.0,Female,Biochemistry,Glucose,6.65,2026-04-29,61-80,April
+LAB034,39.0,Female,Microbiology,Urine Culture,27.97,2026-01-31,31-45,January
+LAB035,78.0,Male,Haematology,Platelet Count,318.27,2026-06-15,61-80,June
+LAB036,61.0,Female,Haematology,Platelet Count,446.05,2026-02-09,61-80,February
+LAB037,42.0,Female,Serology,HIV Screening,0.0,2026-05-08,31-45,May
+LAB038,66.0,Female,Haematology,Haemoglobin,11.72,2026-03-16,61-80,March
+LAB039,44.0,Female,Biochemistry,Creatinine,72.03,2026-05-11,31-45,May
+LAB040,76.0,Female,Biochemistry,Glucose,6.34,2026-03-11,61-80,March
+LAB041,80.0,,Biochemistry,Glucose,9.32,2026-04-17,61-80,April
+LAB042,59.0,Male,Biochemistry,ALT,113.26,2026-05-04,46-60,May
+LAB043,45.0,Male,Biochemistry,ALT,51.86,2026-05-01,31-45,May
+LAB044,77.0,Male,Serology,Hepatitis B Screening,1.0,2026-03-04,61-80,March
+LAB045,33.0,Male,Haematology,Haemoglobin,13.4,2026-04-27,31-45,April
+LAB046,32.0,Male,Microbiology,Urine Culture,49.08,2026-05-22,31-45,May
+LAB047,79.0,Male,Haematology,Haemoglobin,15.31,2026-02-07,61-80,February
+LAB048,79.0,Male,Biochemistry,Creatinine,50.47,2026-04-09,61-80,April
+LAB049,64.0,Female,Microbiology,Urine Culture,22.16,2026-02-18,61-80,February
+LAB050,79.0,Male,Haematology,WBC,14.45,2026-06-03,61-80,June
+LAB051,68.0,Male,Haematology,Platelet Count,187.79,2026-05-11,61-80,May
+LAB052,61.0,Male,Microbiology,Stool Culture,58.16,2026-02-04,61-80,February
+LAB053,72.0,Male,Haematology,WBC,10.52,2026-01-18,61-80,January
+LAB054,69.0,Female,Biochemistry,ALT,108.53,2026-03-12,61-80,March
+LAB055,74.0,Female,Serology,Hepatitis B Screening,1.0,2026-04-17,61-80,April
+LAB056,20.0,Female,Serology,Hepatitis B Screening,1.0,2026-03-29,18-30,March
+LAB057,54.0,Male,Haematology,Haemoglobin,9.57,2026-05-10,46-60,May
+LAB058,68.0,Female,Haematology,Platelet Count,254.19,2026-03-10,61-80,March
+LAB059,24.0,Male,Haematology,WBC,7.52,2026-01-01,18-30,January
+LAB060,38.0,Male,Serology,Hepatitis B Screening,0.0,2026-03-14,31-45,March
+LAB061,26.0,Female,Serology,Hepatitis B Screening,0.0,2026-03-18,18-30,March
+LAB062,56.0,Female,Serology,HIV Screening,0.0,2026-05-31,46-60,May
+LAB063,35.0,Female,Biochemistry,ALT,66.53,2026-05-29,31-45,May
+LAB064,21.0,Female,Haematology,WBC,15.37,2026-06-18,18-30,June
+LAB065,42.0,Female,Microbiology,Stool Culture,95.09,2026-05-06,31-45,May
+LAB066,77.0,Female,Microbiology,Urine Culture,69.02,2026-02-08,61-80,February
+LAB067,31.0,Male,Biochemistry,Creatinine,72.14,2026-04-25,31-45,April
+LAB068,67.0,Male,Serology,Hepatitis B Screening,1.0,2026-05-18,61-80,May
+LAB069,75.0,Male,Microbiology,Urine Culture,27.65,2026-05-04,61-80,May
+LAB070,26.0,Male,Haematology,Platelet Count,315.31,2026-03-30,18-30,March
+LAB071,43.0,Male,Microbiology,Stool Culture,76.02,2026-03-27,31-45,March
+LAB072,70.0,Female,Haematology,Haemoglobin,12.76,2026-05-22,61-80,May
+LAB073,19.0,Female,Microbiology,Stool Culture,98.05,2026-05-20,18-30,May
+LAB074,37.0,Male,Serology,Hepatitis B Screening,0.0,2026-04-07,31-45,April
+LAB075,45.0,Female,Haematology,WBC,7.33,2026-04-27,31-45,April
+LAB076,64.0,Male,Haematology,Platelet Count,212.4,2026-03-24,61-80,March
+LAB077,77.0,Female,Haematology,Haemoglobin,8.93,2026-02-18,61-80,February
+LAB078,24.0,Female,Biochemistry,Glucose,14.74,2026-06-28,18-30,June
+LAB079,61.0,Male,Haematology,Haemoglobin,6.65,2026-03-03,61-80,March
+LAB080,78.0,Male,Biochemistry,Glucose,2.82,2026-05-27,61-80,May
+LAB081,25.0,Female,Microbiology,Stool Culture,5.45,2026-04-09,18-30,April
+LAB082,64.0,Male,Haematology,Platelet Count,181.46,2026-03-01,61-80,March
+LAB083,52.0,Female,Biochemistry,Glucose,18.99,2026-04-16,46-60,April
+LAB084,31.0,Female,Haematology,Platelet Count,337.04,2026-01-12,31-45,January
+LAB085,34.0,Male,Biochemistry,Glucose,15.55,2026-03-23,31-45,March
+LAB086,53.0,Male,Serology,HIV Screening,0.0,2026-05-02,46-60,May
+LAB087,67.0,Female,Microbiology,Stool Culture,87.27,2026-04-08,61-80,April
+LAB088,57.0,Female,Haematology,WBC,12.33,2026-04-09,46-60,April
+LAB089,21.0,Male,Biochemistry,Creatinine,133.27,2026-06-19,18-30,June
+LAB090,19.0,Male,Haematology,Platelet Count,248.21,2026-06-16,18-30,June
+LAB091,79.0,Male,Haematology,WBC,5.32,2026-02-08,61-80,February
+LAB092,23.0,Female,Microbiology,Stool Culture,5.14,2026-05-07,18-30,May
+LAB093,71.0,Female,Biochemistry,Glucose,18.94,2026-01-10,61-80,January
+LAB094,59.0,Male,Haematology,Haemoglobin,11.21,2026-02-02,46-60,February
+LAB095,21.0,Male,Microbiology,Stool Culture,82.21,2026-05-09,18-30,May
+LAB096,71.0,Male,Biochemistry,Creatinine,118.16,2026-06-01,61-80,June
+LAB097,46.0,Female,Biochemistry,ALT,19.45,2026-03-26,46-60,March
+LAB098,80.0,Female,Haematology,Platelet Count,333.25,2026-01-26,61-80,January
+LAB099,35.0,Female,Haematology,Haemoglobin,5.7,2026-04-23,31-45,April
+LAB100,43.0,Female,Serology,Hepatitis B Screening,0.0,2026-01-26,31-45,January
+LAB101,61.0,Male,Serology,Hepatitis B Screening,1.0,2026-05-15,61-80,May
+LAB102,51.0,Female,Biochemistry,Glucose,3.53,2026-04-27,46-60,April
+LAB103,27.0,Female,Microbiology,Stool Culture,24.82,2026-01-04,18-30,January
+LAB104,79.0,Female,Biochemistry,Creatinine,152.78,2026-02-06,61-80,February
+LAB105,53.0,Male,Haematology,WBC,9.49,2026-04-15,46-60,April
+LAB106,31.0,Female,Haematology,WBC,12.73,2026-06-17,31-45,June
+LAB107,48.0,Male,Haematology,Platelet Count,328.29,2026-02-09,46-60,February
+LAB108,65.0,Male,Serology,HIV Screening,1.0,2026-01-20,61-80,January
+LAB109,32.0,Female,Microbiology,Stool Culture,45.05,2026-05-01,31-45,May
+LAB110,25.0,Female,Serology,HIV Screening,1.0,2026-03-09,18-30,March
+LAB111,31.0,Female,Serology,Hepatitis B Screening,1.0,2026-03-28,31-45,March
+LAB112,40.0,Male,Haematology,WBC,17.48,2026-06-09,31-45,June
+LAB113,77.0,Female,Haematology,WBC,19.82,2026-06-27,61-80,June
+LAB114,74.0,Male,Haematology,Haemoglobin,8.97,2026-04-12,61-80,April
+LAB115,79.0,Female,Microbiology,Stool Culture,62.1,2026-06-16,61-80,June
+LAB116,57.0,Female,Serology,Hepatitis B Screening,0.0,2026-01-21,46-60,January
+LAB117,38.0,Male,Biochemistry,ALT,189.78,2026-03-26,31-45,March
+LAB118,33.0,Female,Biochemistry,ALT,45.52,2026-06-22,31-45,June
+LAB119,62.0,Female,Haematology,WBC,5.8,2026-05-17,61-80,May
+LAB120,35.0,Male,Serology,HIV Screening,0.0,2026-04-08,31-45,April
+LAB121,64.0,Female,Serology,Hepatitis B Screening,0.0,2026-03-23,61-80,March
+LAB122,70.0,Female,Serology,HIV Screening,0.0,2026-06-10,61-80,June
+LAB123,41.0,Female,Microbiology,Urine Culture,17.38,2026-05-05,31-45,May
+LAB124,43.0,Female,Serology,Hepatitis B Screening,0.0,2026-05-19,31-45,May
+LAB125,42.0,Male,Haematology,Platelet Count,120.44,2026-01-10,31-45,January
+LAB126,77.0,Male,Microbiology,Urine Culture,40.85,2026-06-08,61-80,June
+LAB127,77.0,Male,Haematology,Haemoglobin,13.96,2026-01-18,61-80,January
+LAB128,77.0,Female,Serology,Hepatitis B Screening,1.0,2026-03-02,61-80,March
+LAB129,62.0,Female,Microbiology,Urine Culture,29.13,2026-06-11,61-80,June
+LAB130,58.0,Female,Serology,Hepatitis B Screening,0.0,2026-06-25,46-60,June
+LAB131,46.0,Male,Microbiology,Urine Culture,28.81,2026-03-15,46-60,March
+LAB132,32.0,Male,Haematology,Haemoglobin,8.68,2026-02-28,31-45,February
+LAB133,62.0,Female,Microbiology,Stool Culture,85.96,2026-01-24,61-80,January
+LAB134,18.0,Female,Haematology,WBC,3.28,2026-04-22,18-30,April
+LAB135,42.0,Male,Serology,Hepatitis B Screening,0.0,2026-01-26,31-45,January
+LAB136,24.0,Female,Serology,HIV Screening,1.0,2026-06-12,18-30,June
+LAB137,26.0,Male,Haematology,WBC,16.18,2026-01-26,18-30,January
+LAB138,41.0,Female,Microbiology,Stool Culture,62.51,2026-04-24,31-45,April
+LAB139,18.0,Female,Biochemistry,Creatinine,175.46,2026-02-12,18-30,February
+LAB140,61.0,Male,Haematology,WBC,18.81,2026-06-27,61-80,June
+LAB141,25.0,Female,Microbiology,Stool Culture,42.51,2026-03-18,18-30,March
+LAB142,41.0,Female,Haematology,WBC,11.8,2026-01-08,31-45,January
+LAB143,80.0,Male,Haematology,WBC,13.66,2026-01-12,61-80,January
+LAB144,28.0,Female,Haematology,Haemoglobin,16.81,2026-03-25,18-30,March
+LAB145,68.0,Male,Haematology,WBC,16.88,2026-01-15,61-80,January
+LAB146,34.0,Male,Serology,HIV Screening,0.0,2026-03-17,31-45,March
+LAB147,25.0,Female,Serology,HIV Screening,0.0,2026-04-02,18-30,April
+LAB148,52.0,Female,Haematology,WBC,4.99,2026-04-06,46-60,April
+LAB149,52.0,Male,Biochemistry,Glucose,7.54,2026-04-21,46-60,April
+LAB150,50.0,Male,Biochemistry,ALT,151.05,2026-02-07,46-60,February
+LAB151,76.0,Female,Serology,HIV Screening,1.0,2026-03-04,61-80,March
+LAB152,22.0,Female,Biochemistry,ALT,90.63,2026-05-16,18-30,May
+LAB153,59.0,Male,Serology,HIV Screening,1.0,2026-04-16,46-60,April
+LAB154,56.0,Female,Haematology,Haemoglobin,13.95,2026-05-25,46-60,May
+LAB155,75.0,Male,Serology,HIV Screening,1.0,2026-06-24,61-80,June
+LAB156,58.0,Male,Haematology,Haemoglobin,17.25,2026-02-16,46-60,February
+LAB157,45.0,Male,Serology,HIV Screening,1.0,2026-02-13,31-45,February
+LAB158,24.0,Female,Haematology,Platelet Count,246.99,2026-02-14,18-30,February
+LAB159,26.0,Male,Haematology,Haemoglobin,12.77,2026-01-21,18-30,January
+LAB160,25.0,Male,Biochemistry,Glucose,18.01,2026-06-06,18-30,June
+LAB161,29.0,Male,Microbiology,Urine Culture,73.45,2026-04-08,18-30,April
+LAB162,51.0,Female,Haematology,WBC,12.87,2026-06-08,46-60,June
+LAB163,50.0,Male,Biochemistry,ALT,10.04,2026-06-24,46-60,June
+LAB164,65.0,Female,Biochemistry,Glucose,6.12,2026-03-03,61-80,March
+LAB165,72.0,Female,Biochemistry,ALT,136.49,2026-05-08,61-80,May
+LAB166,40.0,Male,Biochemistry,Glucose,17.49,2026-05-30,31-45,May
+LAB167,79.0,Male,Haematology,WBC,12.57,2026-02-06,61-80,February
+LAB168,41.0,Female,Microbiology,Stool Culture,2.07,2026-03-01,31-45,March
+LAB169,54.0,Male,Haematology,WBC,15.77,2026-04-29,46-60,April
+LAB170,52.0,Male,Serology,HIV Screening,1.0,2026-06-13,46-60,June
+LAB171,61.0,Female,Biochemistry,ALT,117.37,2026-03-07,61-80,March
+LAB172,57.0,Female,Microbiology,Urine Culture,76.31,2026-04-28,46-60,April
+LAB173,39.0,Female,Microbiology,Urine Culture,17.52,2026-03-07,31-45,March
+LAB174,44.0,Female,Microbiology,Stool Culture,51.9,2026-06-20,31-45,June
+LAB175,52.0,Female,Biochemistry,Glucose,9.96,2026-01-03,46-60,January
+LAB176,18.0,Male,Haematology,Platelet Count,175.17,2026-04-30,18-30,April
+LAB177,52.0,Male,Microbiology,Urine Culture,99.69,2026-03-15,46-60,March
+LAB178,54.0,Male,Haematology,WBC,9.85,2026-06-23,46-60,June
+LAB179,64.0,Male,Haematology,Platelet Count,416.41,2026-05-20,61-80,May
+LAB180,31.0,Female,Microbiology,Stool Culture,96.91,2026-02-10,31-45,February
+LAB181,20.0,Female,Microbiology,Stool Culture,47.0,2026-01-19,18-30,January
+LAB182,18.0,Female,Haematology,Platelet Count,233.76,2026-04-24,18-30,April
+LAB183,22.0,Female,Haematology,Haemoglobin,9.17,2026-03-30,18-30,March
+LAB184,43.0,Male,Biochemistry,Glucose,3.88,2026-05-31,31-45,May
+LAB185,72.0,Male,Biochemistry,ALT,36.36,2026-03-18,61-80,March
+LAB186,80.0,Male,Haematology,Platelet Count,235.24,2026-06-13,61-80,June
+LAB187,31.0,Female,Haematology,Platelet Count,272.96,2026-04-19,31-45,April
+LAB188,56.0,Male,Biochemistry,Glucose,13.93,2026-06-26,46-60,June
+LAB189,44.0,Male,Serology,HIV Screening,1.0,2026-03-06,31-45,March
+LAB190,26.0,Male,Microbiology,Stool Culture,81.36,2026-04-27,18-30,April
+LAB191,32.0,Male,Serology,HIV Screening,0.0,2026-03-19,31-45,March
+LAB192,32.0,Male,Biochemistry,ALT,93.69,2026-02-20,31-45,February
+LAB193,43.0,Male,Haematology,Haemoglobin,9.09,2026-04-09,31-45,April
+LAB194,59.0,Female,Biochemistry,Creatinine,101.12,2026-05-04,46-60,May
+LAB195,77.0,Male,Haematology,Platelet Count,486.58,2026-01-28,61-80,January
+LAB196,30.0,Female,Haematology,WBC,9.28,2026-03-02,18-30,March
+LAB197,68.0,Female,Biochemistry,ALT,105.35,2026-04-08,61-80,April
+LAB198,80.0,Male,Biochemistry,Creatinine,247.39,2026-05-27,61-80,May
+LAB199,49.0,Female,Microbiology,Urine Culture,65.77,2026-04-02,46-60,April
+LAB200,56.0,Female,Biochemistry,ALT,110.81,2026-05-28,46-60,May
